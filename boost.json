@@ -2,7 +2,8 @@
     "agents": [
         "claude_code",
         "codex",
-        "opencode"
+        "opencode",
+        "copilot"
     ],
     "cloud": true,
     "guidelines": true,
