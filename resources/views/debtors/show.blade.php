@@ -28,7 +28,7 @@
             <h2 class="text-xl font-semibold">Loans</h2>
             <hr>
 
-            <table class="w-100">
+            <table class="w-full whitespace-nowrap text-left text-sm">
                 <thead>
                     <tr>
                         <th>Loan ID</th>
@@ -38,15 +38,20 @@
                     </tr>
                 </thead>
                 <tbody>
-                    @foreach ($debtor->loans as $loan)
+                    @forelse ($debtor->loans as $loan)
                         <tr>
                             <td>{{ $loan->id }}</td>
                             <td>{{ $loan->principal }}</td>
                             <td>{{ $loan->type }}</td>
                             <td>{{ $loan->terms }}</td>
                         </tr>
-                    @endforeach
+                    @empty
+                        <tr>
+                            <td colspan="4">No loans to display.</td>
+                        </tr>
+                    @endforelse
                 </tbody>
+            </table>
 
         </div>
     </div>
