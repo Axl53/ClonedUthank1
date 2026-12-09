@@ -3,6 +3,7 @@
 use App\Http\Controllers\DebtorController;
 use App\Http\Controllers\LoanController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\CollectionController;
 
 Route::get('/', function () {
     return view('welcome');
