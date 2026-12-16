@@ -19,6 +19,7 @@ class DebtorControllerTest extends TestCase
 
         $response->assertOk()
             ->assertSeeText('Reyes, Ana')
+            ->assertSee('onclick="window.history.back()"', false)
             ->assertSee(route('debtors.show', $debtorId));
     }
 

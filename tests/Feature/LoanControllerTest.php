@@ -23,6 +23,7 @@ class LoanControllerTest extends TestCase
             ->assertSeeText('Principal')
             ->assertSeeText('Balance')
             ->assertSeeText('Filter Type')
+            ->assertSee('onclick="window.history.back()"', false)
             ->assertSee(route('loans.show', $loanId));
     }
 

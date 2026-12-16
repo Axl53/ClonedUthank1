@@ -1,10 +1,16 @@
 <x-layouts.app title="Debtors">
     <div class="flex flex-col gap-5">
-        <div>
-            <h1 class="text-3xl font-semibold tracking-tight sm:text-4xl">Debtors</h1>
-            <p class="mt-2 text-sm text-stone-600 dark:text-stone-400">
-                {{ number_format($debtors->total()) }} {{ Str::plural('debtor', $debtors->total()) }}
-            </p>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+            <div>
+                <h1 class="text-3xl font-semibold tracking-tight sm:text-4xl">Debtors</h1>
+                <p class="mt-2 text-sm text-stone-600 dark:text-stone-400">
+                    {{ number_format($debtors->total()) }} {{ Str::plural('debtor', $debtors->total()) }}
+                </p>
+            </div>
+            <button type="button" onclick="window.history.back()"
+                class="inline-flex items-center rounded-lg border border-stone-300 bg-white px-4 py-2 text-sm font-semibold text-stone-700 hover:bg-stone-50 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200 dark:hover:bg-stone-800">
+                Back
+            </button>
         </div>
 
         <div class="overflow-x-auto rounded-xl border border-stone-200 bg-white dark:border-stone-800 dark:bg-stone-900">
